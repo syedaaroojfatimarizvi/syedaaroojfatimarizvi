@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Highlights: 20+ months of professional design work, 5 roles, 5 certifications, BS Computer Science expected 2027">
+<title>Highlights: 20+ months of professional design work, 5 roles, 5 certifications, BS Computer Science expected 2027</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#151236"/><stop offset="1" stop-color="#08202a"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+<linearGradient id="nameg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif}
+.card{animation:pop 0.8s cubic-bezier(0.2,0.8,0.2,1) both}
+.num{font-size:40px;font-weight:700}
+.lab{font-size:13px;font-weight:600;fill:#e2e8f0}
+.lab2{font-size:12px;fill:#94a3b8}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+</style>
+<g class="card" style="animation-delay:0.15s">
+<rect x="1" y="11" width="202" height="128" rx="16" fill="url(#bg)" stroke="url(#accent)" stroke-opacity="0.65" stroke-width="1.5"/>
+<rect x="18" y="11" width="60" height="3" rx="1.5" fill="url(#accent)"/>
+<text class="num" x="102" y="70" text-anchor="middle" fill="url(#nameg)">20+</text>
+<text class="lab" x="102" y="98" text-anchor="middle">Months of professional</text>
+<text class="lab2" x="102" y="117" text-anchor="middle">design work (since Mar 2025)</text>
+</g>
+<g class="card" style="animation-delay:0.30s">
+<rect x="233" y="11" width="202" height="128" rx="16" fill="url(#bg)" stroke="url(#accent)" stroke-opacity="0.65" stroke-width="1.5"/>
+<rect x="250" y="11" width="60" height="3" rx="1.5" fill="url(#accent)"/>
+<text class="num" x="334" y="70" text-anchor="middle" fill="url(#nameg)">5</text>
+<text class="lab" x="334" y="98" text-anchor="middle">Freelance, contract and</text>
+<text class="lab2" x="334" y="117" text-anchor="middle">part-time roles</text>
+</g>
+<g class="card" style="animation-delay:0.45s">
+<rect x="465" y="11" width="202" height="128" rx="16" fill="url(#bg)" stroke="url(#accent)" stroke-opacity="0.65" stroke-width="1.5"/>
+<rect x="482" y="11" width="60" height="3" rx="1.5" fill="url(#accent)"/>
+<text class="num" x="566" y="70" text-anchor="middle" fill="url(#nameg)">5</text>
+<text class="lab" x="566" y="98" text-anchor="middle">Professional</text>
+<text class="lab2" x="566" y="117" text-anchor="middle">certifications</text>
+</g>
+<g class="card" style="animation-delay:0.60s">
+<rect x="697" y="11" width="202" height="128" rx="16" fill="url(#bg)" stroke="url(#accent)" stroke-opacity="0.65" stroke-width="1.5"/>
+<rect x="714" y="11" width="60" height="3" rx="1.5" fill="url(#accent)"/>
+<text class="num" x="798" y="70" text-anchor="middle" fill="url(#nameg)">2027</text>
+<text class="lab" x="798" y="98" text-anchor="middle">BS Computer Science</text>
+<text class="lab2" x="798" y="117" text-anchor="middle">(expected graduation)</text>
+</g>
+</svg>
