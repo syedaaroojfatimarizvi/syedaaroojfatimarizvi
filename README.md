@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Syeda Arooj Fatima Rizvi - Computer Science Student | Aspiring Software Engineer" width="100%">
+<img src="banner.svg" alt="Syeda Arooj Fatima Rizvi - Computer Science Student | Aspiring Software Engineer" width="100%">
 
 <br>
 
@@ -14,13 +14,13 @@
 
 <br><br>
 
-<img src="assets/highlights.svg" alt="Highlights: 20+ months of professional design work, 5 roles, 5 certifications, BS Computer Science expected 2027" width="100%">
+<img src="highlights.svg" alt="Highlights: 20+ months of professional design work, 5 roles, 5 certifications, BS Computer Science expected 2027" width="100%">
 
 </div>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-about.svg" alt="About Me" width="100%">
+<img src="section-about.svg" alt="About Me" width="100%">
 
 - 🎓 BS Computer Science student at **Virtual University of Pakistan** (October 2023 – September 2027, expected)
 - 💻 Building my foundation in **C++**, **C**, programming fundamentals, and cloud computing, with web development as my next area of learning
@@ -28,9 +28,9 @@
 - 🌱 Looking for practical opportunities to keep developing my technical skills
 - 📍 Sahiwal, Punjab, Pakistan · 🗣️ Urdu, English
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-experience.svg" alt="Experience" width="100%">
+<img src="section-experience.svg" alt="Experience" width="100%">
 
 | Role | Organization | Period | Type | Highlights |
 | :-- | :-- | :-- | :-- | :-- |
@@ -40,24 +40,24 @@
 | Graphic Designer | Future Growth Company | Aug 2025 | Contract | • Designed social media graphics, promotional creatives, and banners<br>• Developed visual concepts from project requirements and brand identities<br>• Managed feedback and creative tasks while maintaining design quality |
 | Graphic Designer | @MazharAbbasShah (YouTube channel) | Mar 2025 – Present | Part-time, Remote | • Designed YouTube thumbnails, channel banners, and end screens<br>• Created promotional graphics for social media<br>• Collaborated on concepts, revisions, typography, and layout |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-timeline.svg" alt="Career Timeline" width="100%">
+<img src="section-timeline.svg" alt="Career Timeline" width="100%">
 
-<p align="center"><img src="assets/timeline.svg" alt="Timeline of education and roles from October 2023 to September 2027" width="100%"></p>
+<p align="center"><img src="timeline.svg" alt="Timeline of education and roles from October 2023 to September 2027" width="100%"></p>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-work.svg" alt="What I've Worked On" width="100%">
+<img src="section-work.svg" alt="What I've Worked On" width="100%">
 
 - **YouTube channel visuals:** thumbnails, channel banners, and end screens that stay consistent with channel branding
 - **Brand social media content:** educational carousels, promotional posts, reels, and captions for a book store, a digital library, and a product brand
 - **Campaign planning:** content plans for book launches, promotions, and campaigns, backed by topic research and competitor analysis
 - **Print and promotional design:** book covers, bookmarks, banners, and promotional creatives
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-stack.svg" alt="Tech Stack" width="100%">
+<img src="section-stack.svg" alt="Tech Stack" width="100%">
 
 **Languages**
 
@@ -78,9 +78,9 @@
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6366F1?style=for-the-badge)
 ![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-F59E0B?style=for-the-badge)
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-competencies.svg" alt="Core Competencies" width="100%">
+<img src="section-competencies.svg" alt="Core Competencies" width="100%">
 
 | Area | Skills |
 | :-- | :-- |
@@ -90,9 +90,9 @@
 | Content & Research | Content planning, research |
 | Working Style | Communication, time management, client collaboration |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-education.svg" alt="Education & Certifications" width="100%">
+<img src="section-education.svg" alt="Education & Certifications" width="100%">
 
 **Education**
 
@@ -111,9 +111,9 @@
 | Certified C Programmer | C Programming Course | n/a |
 | Digital Marketing | n/a | n/a |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-stats.svg" alt="GitHub Stats" width="100%">
+<img src="section-stats.svg" alt="GitHub Stats" width="100%">
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=syedaaroojfatimarizvi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
@@ -123,15 +123,15 @@
   <img src="https://streak-stats.demolab.com/?user=syedaaroojfatimarizvi&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<img src="assets/section-connect.svg" alt="Let's Connect" width="100%">
+<img src="section-connect.svg" alt="Let's Connect" width="100%">
 
 I'm open to practical opportunities where I can keep growing my technical skills. The quickest ways to reach me:
 
 - 💼 LinkedIn: [syeda-arooj-fatima-rizvi](https://www.linkedin.com/in/syeda-arooj-fatima-rizvi-b942872a0/)
 - 📧 Email: [syedaaroojfatimarizvi59@gmail.com](mailto:syedaaroojfatimarizvi59@gmail.com)
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
 <p align="center"><sub>Thanks for visiting. Continuous learning, one step at a time.</sub></p>
